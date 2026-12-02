@@ -1,0 +1,28 @@
+{
+  "fuel_areas": 296,
+  "association": {
+    "epc_median_all": {
+      "matched": 296,
+      "pearson": -0.488,
+      "spearman": -0.442
+    },
+    "epc_median_existing_houses": {
+      "matched": 296,
+      "pearson": -0.407,
+      "spearman": -0.332
+    }
+  },
+  "unmatched_fuel_codes": [],
+  "epc_only_codes": [],
+  "highest_observed_fuel_share": {
+    "code": "E06000053",
+    "area": "Isles of Scilly",
+    "region": "South West",
+    "households": "1010",
+    "fuel_poor_households": "175",
+    "fuel_poor_pct": "17.32673",
+    "epc_area": "Isles of Scilly",
+    "epc_median_all": "49",
+    "epc_median_existing_houses": "47"
+  }
+}
